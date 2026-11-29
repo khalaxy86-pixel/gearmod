@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "M": "minecraft:dirt",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "MM",
+    " S",
+    " S"
+  ],
+  "result": {
+    "id": "gearmod:dirt_hoe",
+    "count": 1
+  }
+}

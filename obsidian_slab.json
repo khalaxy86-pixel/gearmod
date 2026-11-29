@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "gearmod:block/obsidian_slab"
+    },
+    "type=top": {
+      "model": "gearmod:block/obsidian_slab_top"
+    },
+    "type=double": {
+      "model": "gearmod:block/obsidian_slab_double"
+    }
+  }
+}

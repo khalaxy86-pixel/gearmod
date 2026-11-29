@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "D": "minecraft:dirt"
+  },
+  "pattern": [
+    "DDD"
+  ],
+  "result": {
+    "id": "gearmod:dirt_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "gearmod",
+  "version": "${version}",
+  "name": "Gear Mod",
+  "description": "Dirt, stone and obsidian tools and armor, plus new blocks.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "icon": "assets/gearmod/textures/item/obsidian_sword.png",
+  "entrypoints": {
+    "main": [
+      "com.gearmod.GearMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

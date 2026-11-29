@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "gearmod:dirt"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "gearmod:dirt"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "gearmod:dirt"
+      }
+    ]
+  }
+}

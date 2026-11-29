@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "M": "minecraft:obsidian",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "MM",
+    " S",
+    " S"
+  ],
+  "result": {
+    "id": "gearmod:obsidian_hoe",
+    "count": 1
+  }
+}
